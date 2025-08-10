@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://actors/TowerFoundation/TowerFoundation.tscn" type="PackedScene" id=1]
+
+[node name="Spatial" type="Spatial"]
+
+[node name="TowerFoundation" parent="." instance=ExtResource( 1 )]
+chance = 100
+
+[node name="Camera" type="Camera" parent="."]
+transform = Transform( 0.93343, -0.139982, 0.330323, 0, 0.920737, 0.390185, -0.358759, -0.36421, 0.859443, 0, 2.65514, 5.09769 )

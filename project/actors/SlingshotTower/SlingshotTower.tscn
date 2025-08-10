@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://actors/SlingshotTower/slingshot_tower.glb" type="PackedScene" id=1]
+[ext_resource path="res://logic/ProjectileLauncherComponent/ProjectileLauncherComponent.tscn" type="PackedScene" id=2]
+[ext_resource path="res://actors/SlingshotTower/Rock/Rock.tscn" type="PackedScene" id=3]
+
+[node name="SlingshotTower" type="Spatial"]
+
+[node name="slingshot_tower" parent="." instance=ExtResource( 1 )]
+transform = Transform( 0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0 )
+
+[node name="ProjectileLauncherComponent" parent="." instance=ExtResource( 2 )]
+projectile_type = ExtResource( 3 )
+max_range = 4.0
